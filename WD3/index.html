@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎮 PLAY ZONE</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+  <!-- 🎮 PLAY ZONE Title -->
+  <header class="title-section">
+    <span class="emoji">🎮</span>
+    <h1 class="main-title">PLAY ZONE</h1>
+    <button id="settings-btn" title="Settings">⚙️</button>
+  </header>
+
+  <!-- 🧠 Quiz Sections -->
+  <main class="quiz-section">
+    <!-- OVERALL HEADING -->
+    <section class="quiz-block">
+      <h2 style="text-align:center;font-size:28px;color:#e74c3c">🌟 Total 25 Questions: Let's Play! 🌟</h2>
+    </section>
+
+    <!-- 1️⃣ MCQ -->
+    <section class="quiz-block" id="mcq-section">
+      <h3>💡 Multiple Choice Questions (10)</h3>
+      <img src="images/superman.png" alt="Superman" class="hero-icon" />
+      <div id="mcq-container"></div>
+    </section>
+
+    <!-- 2️⃣ Single Answer -->
+    <section class="quiz-block" id="single-answer-section">
+      <h3>✍️ Single Answer Questions (10)</h3>
+      <img src="images/spiderman.png" alt="Spiderman" class="hero-icon" />
+      <div id="single-answer-container"></div>
+    </section>
+
+    <!-- 3️⃣ Fill in the Blanks -->
+    <section class="quiz-block" id="fill-blanks-section">
+      <h3>🔎 Fill in the Blanks (5)</h3>
+      <img src="images/mario.png" alt="Mario" class="hero-icon" />
+      <div id="fill-blanks-container"></div>
+    </section>
+
+    <!-- 📊 Final Score -->
+    <section id="final-score" class="hide">
+      <h2>Your Final Score: <span id="score-value">0</span>/25</h2>
+      <div id="final-emoji">🧘‍♂️</div>
+      <div class="hero-text">You’re a Hero!</div>
+      <button onclick="location.reload()">🔁 Restart</button>
+    </section>
+  </main>
+
+  <!-- ⚙️ Settings Panel -->
+  <div id="settings-panel" class="hide">
+    <div class="settings-content">
+      <h2>✨ Settings</h2>
+      <label for="theme">Theme:</label>
+      <select id="theme">
+        <option value="light">🌞 Light</option>
+        <option value="dark">🌙 Dark</option>
+      </select>
+      <br /><br />
+      <button id="close-settings">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

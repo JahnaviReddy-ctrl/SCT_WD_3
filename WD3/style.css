@@ -1,0 +1,269 @@
+/* 🌐 GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f6f8ff, #e9f3ff);
+  color: #222;
+  scroll-behavior: smooth;
+  padding-bottom: 50px;
+  transition: background 0.5s ease;
+}
+
+/* 🎮 TITLE SECTION */
+.title-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 30px 0 20px;
+  position: relative;
+}
+
+.emoji {
+  font-size: 50px;
+}
+
+.main-title {
+  font-size: 60px;
+  font-weight: 900;
+  color: #ff3c3c;
+  letter-spacing: 3px;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+#settings-btn {
+  position: absolute;
+  right: 20px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+}
+
+/* 🧠 QUIZ SECTIONS */
+.quiz-section {
+  width: 95%;
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.quiz-block {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  animation: fadeInUp 0.7s ease;
+  transition: transform 0.3s ease;
+}
+
+.quiz-block:hover {
+  transform: scale(1.02);
+}
+
+.quiz-block h2,
+.quiz-block h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.question-block {
+  margin-bottom: 20px;
+}
+
+.question-block label,
+.question-block p {
+  font-size: 18px;
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+input[type="text"] {
+  padding: 8px;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  outline: none;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+input[type="text"]:hover {
+  border-color: #888;
+  background: #f4fbff;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+}
+
+.correct {
+  background-color: #d6ffd4 !important;
+  border-color: #2ecc71;
+}
+
+.incorrect {
+  background-color: #ffd6d6 !important;
+  border-color: #e74c3c;
+}
+
+/* 📊 FINAL SCORE */
+#final-score {
+  text-align: center;
+  padding: 30px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.1);
+  margin-bottom: 100px;
+}
+
+#score-value {
+  font-size: 40px;
+  color: #27ae60;
+}
+
+#final-emoji {
+  font-size: 70px;
+  margin: 20px 0 10px;
+  animation: bounce 1s infinite alternate;
+}
+
+.hero-text {
+  font-size: 26px;
+  color: #ff3c3c;
+  font-weight: bold;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #ffefc3;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #ffda7c;
+}
+
+/* ⚙️ SETTINGS PANEL */
+#settings-panel {
+  position: fixed;
+  top: 0; left: 0;
+  height: 100vh;
+  width: 100vw;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.settings-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.settings-content h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #8e44ad;
+}
+
+.hide {
+  display: none;
+}
+
+/* ✨ Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-10px); }
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 5px red; }
+  100% { text-shadow: 0 0 15px yellow; }
+}
+
+/* 🎮 Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #bbb;
+  border-radius: 4px;
+}
+
+/* 🦸 Hero Icon Style */
+.hero-icon {
+  width: 80px;
+  display: block;
+  margin: 0 auto 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* 💡 Light/Dark Themes Ready */
+body.dark-theme {
+  background: #1f1f1f;
+  color: #eee;
+}
+
+body.dark-theme .quiz-block,
+body.dark-theme #final-score,
+body.dark-theme .settings-content {
+  background: #2a2a2a;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme button {
+  background-color: #444;
+  color: #fff;
+}
+
+body.dark-theme button:hover {
+  background-color: #666;
+}
+
+body.dark-theme #settings-btn {
+  color: #fff;
+}
